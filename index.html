@@ -339,30 +339,134 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 .finance-safety{font-size:13px;color:var(--muted);margin:10px 0 0}
 @media(max-width:650px){.decision-viz,.capacity-viz,.finance-visual{grid-template-columns:1fr}.influence-viz,.flow-viz{grid-template-columns:1fr}.influence-picture{height:90px}.finance-visual .finance-photo{max-height:220px}.retro-visual{padding:14px}.finance-effects>div{grid-template-columns:95px 1fr}.ai-source .arrow{transform:rotate(90deg)}.capacity-field{min-height:280px}}
 
+
+/* Retrofit: a training-inspired editorial layout, with Ypifany's own identity. */
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+.wrap{max-width:1120px}
+.fit-nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 0 14px}
+.fit-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:Archivo,sans-serif;font-weight:800;font-size:18px;white-space:nowrap}
+.fit-brand img{width:40px;height:40px;border-radius:50%}
+.fit-brand .fit-accent{color:var(--gold-deep)}
+.fit-navlinks{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.fit-navlinks a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+.fit-navlinks a:hover,.fit-navlinks a:focus-visible{text-decoration:underline}
+.fit-navlinks .fit-contact{background:var(--navy);color:var(--navy-ink);border-radius:8px;padding:10px 15px}
+.fit-hero{background:#172C2B;color:#F9F6EC;border-radius:18px;display:grid;grid-template-columns:1.05fr 1fr;min-height:430px;overflow:hidden;margin:0}
+.fit-hero-copy{padding:clamp(26px,5.2vw,66px);display:flex;justify-content:center;flex-direction:column;align-items:flex-start}
+.fit-hero .eyebrow{color:#D6BC72;margin:0 0 18px;letter-spacing:.11em}
+.fit-hero h1{font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(34px,5.3vw,63px);line-height:1.02;letter-spacing:-.035em;margin:0;color:#F9F6EC;text-wrap:balance}
+.fit-hero h1 em{font-style:normal;color:#E0C374}
+.fit-hero .fit-hero-description{font-size:clamp(16px,2vw,20px);line-height:1.45;margin:24px 0 0;max-width:43ch;color:#E2E6DC}
+.fit-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:28px}
+.fit-actions a{font-weight:700;text-decoration:none;font-size:14px}
+.fit-primary{display:inline-block;background:#E0C374;color:#172C2B;border-radius:8px;padding:12px 18px;box-shadow:0 4px 10px #0002}
+.fit-secondary{color:#F9F6EC;border-bottom:1px solid #E0C374;padding-bottom:3px}
+.fit-hero-photo{height:100%;position:relative;min-width:0;background:#243A38}
+.fit-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:60% center;display:block;position:absolute;inset:0}
+.fit-hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,44,43,.22),transparent 40%);pointer-events:none}
+.fit-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;background:var(--surface);margin:16px 0 0;overflow:hidden}
+.fit-strip>div{padding:18px 22px}
+.fit-strip>div+div{border-left:1px solid var(--line)}
+.fit-strip b{font-family:Archivo,sans-serif;font-size:15px;display:block;margin-bottom:4px;color:var(--gold-deep)}
+.fit-strip p{margin:0;font-size:14px;color:var(--muted);line-height:1.4}
+.fit-intro{margin:48px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.fit-intro h2{font-size:clamp(26px,3.7vw,39px);line-height:1.15;margin:0;max-width:20ch}
+.fit-intro p{font-size:16px;line-height:1.55;color:var(--muted);margin:0 0 10px}
+.fit-intro strong{color:var(--ink)}
+.fit-intro .fit-quote{color:var(--ink);font-size:18px;font-weight:600;border-left:3px solid var(--gold);padding-left:15px;margin:14px 0}
+.fit-program-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:16px 0 0}
+.fit-program{display:flex;flex-direction:column;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .18s ease,border-color .18s ease}
+.fit-program:is(:hover,:focus-visible){transform:translateY(-3px);border-color:var(--gold-deep);outline-offset:4px}
+.fit-program .fit-thumb{height:154px;overflow:hidden;background:var(--new-bg);display:grid;place-items:center;position:relative}
+.fit-thumb img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.fit-thumb.slide-thumb img{object-fit:contain;padding:3px;box-sizing:border-box}
+.fit-thumb.scan-thumb{background:#172C2B;color:#fff;justify-items:stretch;padding:23px;box-sizing:border-box;align-content:center;gap:8px}
+.scan-thumb .fit-scan-label{font-size:12px;color:#E0C374;font-weight:700;letter-spacing:.08em}
+.scan-thumb .fit-scan-stat{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.fit-scan-stat strong{font-family:Archivo,sans-serif;font-size:30px;line-height:1}
+.scan-thumb .fit-scan-track{height:9px;background:#405650;border-radius:6px;overflow:hidden}
+.fit-scan-track span{display:block;width:4.166667%;height:100%;background:#E0C374;border-radius:6px}
+.scan-thumb .fit-scan-label2{font-size:12px;color:#DDE4DB}
+.fit-program .fit-program-text{padding:19px;display:flex;flex-direction:column;flex:1}
+.fit-program h3{margin:0 0 5px;font-size:19px}
+.fit-program p{font-size:14px;line-height:1.4;color:var(--muted);margin:0 0 15px}
+.fit-program .fit-program-link{font-weight:700;color:var(--gold-deep);font-size:14px;margin-top:auto}
+.fit-section-title{margin-bottom:4px}
+#training-plan .steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+#training-plan .step{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--surface);align-items:start}
+#training-plan .step .n{background:var(--navy);color:var(--navy-ink);width:30px;height:30px;min-width:30px;border-radius:50%;display:grid;place-items:center}
+#training-plan .step b{font-size:16px}
+#training-plan .step p{font-size:14px}
+.fit-practice{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:18px;margin:14px 0}
+.fit-practice h3{margin:0 0 5px;font-size:18px}
+.fit-practice>p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+.fit-load-tabs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 14px}
+.fit-load-tabs button{background:var(--new-bg);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:9px 12px;font:600 14px 'Source Sans 3',sans-serif;cursor:pointer}
+.fit-load-tabs button[aria-pressed="true"]{background:#2E6B53;color:#fff;border-color:#2E6B53}
+.fit-load-result{display:grid;grid-template-columns:minmax(130px,.5fr) minmax(0,1.5fr);gap:18px;align-items:center;background:var(--new-bg);border-radius:10px;padding:15px}
+.fit-load-weight{display:flex;align-items:center;justify-content:center;min-height:95px}
+.fit-load-weight .bar{width:42px;height:12px;background:#6A756C;display:block;border-radius:3px}
+.fit-load-weight .plate{height:var(--plate-h,43px);width:var(--plate-w,16px);border-radius:6px;background:#2E6B53;border:2px solid #243A38;box-shadow:inset 2px 0 0 #ffffff22;transition:height .18s,width .18s}
+.fit-load-result[data-load="edge"] .plate{--plate-h:67px;--plate-w:23px;background:#B78E39}
+.fit-load-result[data-load="beyond"] .plate{--plate-h:88px;--plate-w:33px;background:#835E3C}
+.fit-load-result strong{font-family:Archivo,sans-serif;font-size:16px;line-height:1.3;display:block}
+.fit-load-result p{margin:5px 0 0;font-size:14px;line-height:1.45}
+.fit-load-result .fit-load-action{font-weight:600}
+.fit-cta-band{background:#172C2B;color:#F9F6EC;padding:30px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:36px}
+.fit-cta-band h2{color:#F9F6EC;font-size:24px;margin:0 0 6px}
+.fit-cta-band p{margin:0;color:#DDE4DB;font-size:15px;max-width:60ch}
+.fit-cta-band a{flex:none;text-decoration:none;font-weight:700}
+@media(max-width:800px){.fit-nav{align-items:flex-start;flex-wrap:wrap;gap:12px}.fit-navlinks{gap:12px}.fit-hero{grid-template-columns:1fr;min-height:0}.fit-hero-copy{padding:30px}.fit-hero-photo{height:300px;min-height:0}.fit-hero-photo img{object-position:60% 50%}.fit-intro{grid-template-columns:1fr;gap:12px}.fit-intro h2{max-width:24ch}.fit-program-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.fit-strip>div{padding:14px}.fit-cta-band{flex-wrap:wrap}}
+@media(max-width:560px){.fit-nav{padding-top:13px}.fit-brand{font-size:16px}.fit-navlinks{gap:11px}.fit-navlinks a{font-size:13px}.fit-navlinks .fit-contact{padding:6px 9px}.fit-hero-copy{padding:27px 22px}.fit-hero-photo{height:245px}.fit-strip{grid-template-columns:1fr}.fit-strip>div+div{border-left:0;border-top:1px solid var(--line)}.fit-program-grid,#training-plan .steps{grid-template-columns:1fr}.fit-program .fit-thumb{height:170px}.fit-load-result{grid-template-columns:1fr;gap:6px}.fit-cta-band{padding:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fit-program,.fit-load-weight .plate{transition:none}}
+
 </style>
 
 <div class="wrap">
 <a class="skip" href="#main">Skip to the playbook</a>
-<header class="hero">
-  <div class="brandrow"><img class="logo" src="img/ypifany-logo.png" alt="Ypifany" width="44" height="44"><div class="eyebrow">AN YPIFANY PROCESS</div></div>
-  <h1>AI Retrofit Playbook</h1>
-  <p class="promise">Keep the course you already teach. Add one AI step, and build the thing a tool cannot give you: <span class="hl">judgment you can stand behind.</span></p>
-  <p class="lede">One useful AI step within an activity students already do. Keep the course and develop the learner’s capacity to evaluate, decide and stand behind the work. Examples include financial management, a real cybersecurity deck and certification practice. Use tools the program already has whenever possible.</p>
-  <p class="herocta"><a class="ctabtn" href="#who">Talk with Cheryl about your course</a></p>
-  <p><a href="#financial-management">See the financial management example</a></p>
+<nav class="fit-nav" aria-label="Playbook navigation">
+  <a class="fit-brand" href="#top"><img src="img/ypifany-logo.png" alt="Ypifany" width="40" height="40"><span>AI Retro<span class="fit-accent">fit</span> Playbook</span></a>
+  <div class="fit-navlinks"><a href="#training-plan">The method</a><a href="#examples">Examples</a><a href="#evaluation">Evaluation</a><a href="#who" class="fit-contact">Work with Cheryl</a></div>
+</nav>
+<header class="fit-hero" id="top">
+  <div class="fit-hero-copy">
+    <div class="eyebrow">AN YPIFANY LEARNING DESIGN PROCESS</div>
+    <h1>AI is the weight.<br><em>Decision-making is the workout.</em></h1>
+    <p class="fit-hero-description">Keep the course you already teach. Add one intentional AI step that develops the learner’s capacity to evaluate, decide and stand behind their work.</p>
+    <div class="fit-actions"><a class="fit-primary" href="#training-plan">See the training plan</a><a class="fit-secondary" href="#examples">Explore worked examples</a></div>
+  </div>
+  <div class="fit-hero-photo"><img src="img/retrofit-weights.webp" width="1200" height="800" alt="An adult holding a dumbbell beside a notebook, an illustration of intentional practice" fetchpriority="high"></div>
 </header>
-
 <main id="main">
+<div class="fit-strip" aria-label="What the retrofit changes">
+  <div><b>Keep the curriculum</b><p>Start with the activities you already teach.</p></div>
+  <div><b>Add one AI touchpoint</b><p>Protect the thinking and practice the lesson needs.</p></div>
+  <div><b>Observe the decisions</b><p>See what students can actually do and explain.</p></div>
+</div>
+<div class="fit-intro">
+  <h2>What are we actually training?</h2>
+  <div><p>AI can help us do work beyond our current capacity. That does not mean our capacity has grown. Like lifting weights, it can reveal what we are ready for and where we need more practice.</p><p class="fit-quote">The goal is not to become more. It is to grow into our possibilities.</p><p><strong>Train decision-making:</strong> ask better questions, examine assumptions, research, wonder, learn and unlearn. AI should be weights for our thinking, not a replacement for it. The human decision remains our work.</p></div>
+</div>
 
+<section id="examples">
+  <h2>Choose a course you already teach</h2>
+  <p class="sub">See how the same method fits different kinds of work.</p>
+  <div class="fit-program-grid">
+    <a class="fit-program" href="#financial-management"><div class="fit-thumb"><img src="img/finance-budget.webp" width="1000" height="667" loading="lazy" alt="Budget worksheet and calculator"></div><div class="fit-program-text"><h3>Financial management</h3><p>Build, review and decide what belongs in a budget.</p><span class="fit-program-link">See the budgeting example →</span></div></a>
+    <a class="fit-program" href="#cybersecurity-example"><div class="fit-thumb slide-thumb"><img src="img/before-25.png" loading="lazy" alt="Original cybersecurity lesson slide about viewing system processes"></div><div class="fit-program-text"><h3>STEM &amp; cybersecurity</h3><p>Keep the real lesson. See seven before-and-after examples.</p><span class="fit-program-link">Explore the course retrofit →</span></div></a>
+    <a class="fit-program" href="#certification-example"><div class="fit-thumb scan-thumb" aria-label="Illustrative lab scenario: scan reached one of 24 signed-in pages"><span class="fit-scan-label">ILLUSTRATIVE LAB EVIDENCE</span><div class="fit-scan-stat"><strong>0 found</strong><span>1 of 24 pages</span></div><div class="fit-scan-track"><span></span></div><span class="fit-scan-label2">What can you stand behind?</span></div><div class="fit-program-text"><h3>Certification preparation</h3><p>Move beyond recall to decisions under uncertainty.</p><span class="fit-program-link">See the professional practice →</span></div></a>
+  </div>
+</section>
 <div class="spine">
   <div class="k">THE ONE IDEA</div>
   <p class="big">Own what you put your name on.</p>
-  <p>AI can influence a decision. The learner remains accountable for choosing to use its response. Approval alone does not establish authorship or competence. Evaluate the response, make the contribution visible, and decide what to stand behind. Permission and privacy always apply.</p>
+  <p>AI may influence a decision. The learner remains accountable for using its response. Approval alone does not establish authorship or competence. Evaluate the response, show the actual contribution and decide what to stand behind. Permission and privacy always apply.</p>
 </div>
 
-<section>
-  <details class="certwrap">
-  <summary>The six rules</summary>
+<section id="training-plan">
+  <h2>The training plan: six moves</h2>
+  <details class="certwrap" open>
+  <summary>How to retrofit a lesson</summary>
   <div class="certbody">
   <p class="sub">Six moves, in order, starting with the lesson you already have. The lesson's objectives stay, one new objective is added, and the course is never replaced. The rules keep the impact high without adding much cost.</p>
   <div class="steps">
@@ -403,8 +507,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 </section>
 
 <section id="capacity">
-  <h2>The edge: how far the AI reaches</h2>
-  <p class="sub">Think of a tether between the learner and the work. AI can reveal what is within, at the edge of, or beyond the learner’s current capacity.</p>
+  <h2>Choose the right weight</h2>
+  <p class="sub">AI can reveal what is within, at the edge of, or beyond the learner’s current capacity. The learning design makes those limits visible. The goal is purposeful practice, not blind trust.</p>
   <figure class="retro-visual capacity-viz" aria-label="Three concentric levels of capacity, surrounded by uncertainty">
     <div class="capacity-field"><div class="uncertainty-label">Uncertainty is always present</div><div class="capacity-rings" aria-hidden="true"><div class="capacity-middle"><div class="capacity-core">Current<br>capacity</div></div></div></div>
     <div class="capacity-legend">
@@ -414,6 +518,19 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
     </div>
     <figcaption style="grid-column:1/-1">AI-assisted success does not establish unaided competence.</figcaption>
   </figure>
+  <div class="fit-practice">
+    <h3>Try it: the weight changes, not the learner</h3>
+    <p>Same budgeting lesson. Three possible levels of AI-assisted work. Choose a level to see what the student needs to exercise.</p>
+    <div class="fit-load-tabs" role="group" aria-label="Choose a level of learner capacity">
+      <button type="button" data-load="within" aria-pressed="true">Within reach</button>
+      <button type="button" data-load="edge" aria-pressed="false">At the edge</button>
+      <button type="button" data-load="beyond" aria-pressed="false">Beyond reach</button>
+    </div>
+    <div class="fit-load-result" data-load="within" id="fit-load-result" aria-live="polite">
+      <div class="fit-load-weight" aria-hidden="true"><i class="plate"></i><i class="bar"></i><i class="plate"></i></div>
+      <div><strong id="fit-load-task">AI checks the arithmetic of a familiar budget.</strong><p id="fit-load-action" class="fit-load-action">The student independently checks the totals and explains what to keep.</p><p id="fit-load-focus">Practice: evaluating evidence within existing capacity.</p></div>
+    </div>
+  </div>
   <div class="next"><b>THE STRETCH SUBMISSION</b><p>Show the work, what the learner can support with evidence, and what they cannot yet explain. The instructor uses this to guide the next practice.</p></div>
 </section>
 
@@ -450,7 +567,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
   <p class="finance-safety"><strong>Student privacy:</strong> Use institution-approved, age-appropriate AI and fictional inputs only. No real student or family financial information. If individual access is unavailable, the instructor can operate the live tool while students direct and evaluate it.</p>
 </section>
 
-<section>
+<section id="cybersecurity-example">
   <h2>Worked example: one real deck, before and after</h2>
   <p class="sub">The deck: <strong>"Information Technology, Networking, and Security Fundamentals: Session 2 — Ethics &amp; Core IT and Security Principles,"</strong> one of my own decks, built for a nonprofit STEM cyber program. Click through each option: the left card is the existing slide, which stays exactly as it is; the right card is the new slide added after it, extending the same task.</p>
 
@@ -600,7 +717,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
   <p class="why">Why these seven work: each one adds AI at a spot where the deck already asks for practice, exploration, or a check, so the AI step feels like the lesson continuing, not a new lesson starting. Across all seven, the total new material is six new slides and one modified slide.</p>
 </section>
 
-<section>
+<section id="agents">
   <h2>When the AI acts: two added rules for agents</h2>
   <p class="sub">Same one idea, higher stakes. With generative AI you are answerable for what you share. An agent acts: it takes steps on its own, so now you are answerable for what it does in your name. That is why an agent gets two more rules. An agent may extend a learner’s reach, but the risk depends on its scope, actions and the impact on others. These two rules keep those actions visible and bounded. Don't read about them, try them. Picture your home office. You gave an agent this job: <strong>"Sort this week's receipts and draft a reply to my landlord about the rent."</strong> Now run it, and read what it does.</p>
   <div class="demo">
@@ -708,9 +825,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
   </div>
 </section>
 
-<section>
+<section id="certification-example">
+  <h2>Certification practice: beyond exam preparation</h2>
   <details class="certwrap">
-  <summary>For certification trainers: beyond exam preparation</summary>
+  <summary>Open the certification example</summary>
   <div class="certbody">
   <p class="sub">Certification preparation helps students learn the concepts and practice exam questions. AI can assist with recall and explanations, but a convincing response does not establish a learner’s readiness to do the work. Employers also need people who can evaluate information in context, identify uncertainty and decide what to do next. The retrofit adds that experience without replacing exam preparation.</p>
 
@@ -770,8 +888,9 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
   </details>
 </section>
 
-<section>
-  <h2>Evaluate it with the Ypifany Evaluation Model</h2>
+<section id="evaluation">
+  <h2>Observe what the learner can do</h2>
+  <p class="sub"><strong>The Ypifany Evaluation Model</strong></p>
   <p class="sub">A model of my own, ten years in the making. Evaluation is for use, not for proof. It produces information to consider the merit (fit with criteria), worth (what the work makes possible) and significance (its importance) in context. The learner’s own work and decisions provide evidence to inform what the learner and instructor do next.</p>
 
   <div class="spine" style="margin-top:6px">
@@ -794,6 +913,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
     <ol><li>What did AI contribute to your work?</li><li>What did you decide to accept, reject or investigate, and why?</li><li>What can you now do or explain without AI?</li></ol>
   </div>
 </section>
+
+<aside class="fit-cta-band" aria-label="Apply the retrofit to your course"><div><h2>Ready to retrofit a course?</h2><p>Bring an existing lesson. Identify the work students need to practice and where AI can assist without replacing their decisions.</p></div><a href="#who" class="fit-primary">Talk with Cheryl</a></aside>
 
 <section id="who" aria-labelledby="who-title">
   <h2 id="who-title">Who made this playbook</h2>
@@ -1092,5 +1213,24 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
   if(det){ det.addEventListener('toggle', function(){ if(det.open) run(); }); }
   if('IntersectionObserver' in window){ var ob=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ run(); ob.disconnect(); } }); }, {threshold:0.2}); ob.observe(term); }
   else { run(); }
+})();
+</script><script>
+(function(){
+  var tabs=Array.prototype.slice.call(document.querySelectorAll('.fit-load-tabs button'));
+  var card=document.getElementById('fit-load-result');
+  if(!card||!tabs.length)return;
+  var examples={
+    within:["AI checks the arithmetic of a familiar budget.","The student independently checks the totals and explains what to keep.","Practice: evaluating evidence within existing capacity."],
+    edge:["AI suggests an irregular expense the student had not considered.","The student investigates the scenario and decides whether to adjust the budget.","Practice: asking better questions and extending capacity."],
+    beyond:["AI produces a complex cash-flow forecast the student cannot yet explain.","The student identifies which assumptions and methods need investigation or qualified review before relying on it.","Practice: recognizing the limits of current capacity and deciding what to do next."]
+  };
+  tabs.forEach(function(tab){tab.addEventListener('click',function(){
+    var key=tab.getAttribute('data-load'),v=examples[key];if(!v)return;
+    tabs.forEach(function(other){other.setAttribute('aria-pressed',other===tab?'true':'false');});
+    card.setAttribute('data-load',key);
+    document.getElementById('fit-load-task').textContent=v[0];
+    document.getElementById('fit-load-action').textContent=v[1];
+    document.getElementById('fit-load-focus').textContent=v[2];
+  });});
 })();
 </script>
