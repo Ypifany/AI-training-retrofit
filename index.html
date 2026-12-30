@@ -442,6 +442,12 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
 .resource-body>section:first-child>h2{font-size:22px}
 .resource-body>section{scroll-margin-top:16px}
 @media(max-width:560px){.buyer-about{grid-template-columns:1fr;gap:16px;padding:18px}.buyer-about .whophoto{max-width:125px}.resource-body{padding:10px}}
+
+.retrofit-close-row{display:flex;justify-content:flex-end;padding:12px 16px 16px}
+.retrofit-collapse{background:var(--new-bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px 15px;font:600 14px 'Source Sans 3',sans-serif;cursor:pointer}
+.retrofit-collapse:hover{border-color:var(--gold-deep);color:var(--gold-deep)}
+.retrofit-collapse:focus-visible{outline:2px solid var(--gold-deep);outline-offset:3px}
+.retrofit-collapse span{margin-left:6px}
 </style>
 
 <div class="wrap">
@@ -507,8 +513,8 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
     <div class="step"><div class="n">6</div><div><b>Show actual contribution.</b><p>The submission identifies what AI contributed and what the student contributed, including decisions or revisions. Do not penalize honest disclosure of permitted AI use. Disclosure is useful evidence, not proof of competence or authorship.</p></div></div>
   </div>
   </div>
-  </details>
-</section></div></details>
+  <div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close this section <span aria-hidden="true">↑</span></button></div></details>
+</section></div><div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close this section <span aria-hidden="true">↑</span></button></div></details>
 <details class="resource"><summary>Financial management example</summary><div class="resource-body"><section id="financial-management">
   <h2>Worked example: financial management</h2>
   <p class="sub">Keep the budgeting activity. Add one AI review. Use fictional data.</p>
@@ -540,7 +546,7 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
     <p>Evaluate an AI-assisted budget against independent calculations, relevant criteria and the fictional scenario. Explain decisions and remaining gaps.</p>
   </div>
   <p class="finance-safety"><strong>Student privacy:</strong> Use institution-approved, age-appropriate AI and fictional inputs only. No real student or family financial information. If individual access is unavailable, the instructor can operate the live tool while students direct and evaluate it.</p>
-</section></div></details>
+</section></div><div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close this section <span aria-hidden="true">↑</span></button></div></details>
 <details class="resource"><summary>STEM and cybersecurity example</summary><div class="resource-body"><section id="cybersecurity-example">
   <h2>Worked example: one real deck, before and after</h2>
   <p class="sub">The deck: <strong>"Information Technology, Networking, and Security Fundamentals: Session 2 — Ethics &amp; Core IT and Security Principles,"</strong> one of my own decks, built for a nonprofit STEM cyber program. Click through each option: the left card is the existing slide, which stays exactly as it is; the right card is the new slide added after it, extending the same task.</p>
@@ -689,7 +695,7 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
   </div>
 
   <p class="why">Why these seven work: each one adds AI at a spot where the deck already asks for practice, exploration, or a check, so the AI step feels like the lesson continuing, not a new lesson starting. Across all seven, the total new material is six new slides and one modified slide.</p>
-</section></div></details>
+</section></div><div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close this section <span aria-hidden="true">↑</span></button></div></details>
 <details class="resource"><summary>Certification preparation example</summary><div class="resource-body"><section id="certification-example">
   <h2>Certification practice: beyond exam preparation</h2>
   <details class="certwrap">
@@ -739,7 +745,7 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
         <summary>Beat 3 · The summary</summary>
         <p>AI drafted the executive summary. It reads clean and sure of itself, more sure than the evidence supports. It is going to leadership.</p>
         <p class="judgq">What does the student change before their name goes on it?</p>
-      </details>
+      <div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close this section <span aria-hidden="true">↑</span></button></div></details>
       <div class="report show" style="margin-top:12px"><b>WHAT THE STUDENT DOES</b><p>Work the incident live, in a sandbox or range, with AI in the loop. The artifact is the run itself: where they re-scoped the scan, how they checked the evidence, what they cut from the overconfident summary, and the call they stood behind. The environment records the moves, so what a hiring manager sees is decisions, not a write-up a tool could have produced. No range? Have them run it on screen and defend each call out loud. Different setup; observable decisions and explanations provide evidence in either case.</p></div>
       <p class="trainingend" style="margin-top:12px">No answer key. The instructor runs the discussion. What holds across every beat is that the person who signs it owns what the AI did and did not do.</p>
     </div>
@@ -750,8 +756,8 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
     <p>The instructor can observe how the learner evaluates a confident AI response, checks the real system, identifies what remains unknown and takes responsibility for the next action. That gives the program useful evidence about readiness for more practice or work. It does not guarantee employment, certification or repeat business.</p>
   </div>
   </div>
-  </details>
-</section></div></details>
+  <div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close this section <span aria-hidden="true">↑</span></button></div></details>
+</section></div><div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close this section <span aria-hidden="true">↑</span></button></div></details>
 <details class="resource"><summary>Measuring learning and transfer</summary><div class="resource-body"><section id="evaluation">
   <h2>Observe what the learner can do</h2>
   <p class="sub"><strong>The Ypifany Evaluation Model</strong></p>
@@ -776,7 +782,7 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
     <p>Keep student feedback simple:</p>
     <ol><li>What did AI contribute to your work?</li><li>What did you decide to accept, reject or investigate, and why?</li><li>What can you now do or explain without AI?</li></ol>
   </div>
-</section></div></details>
+</section></div><div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close this section <span aria-hidden="true">↑</span></button></div></details>
 <details class="resource"><summary>AI and decision-making</summary><div class="resource-body"><section id="ai-influence">
   <h2>What AI can influence</h2>
   <p class="sub">Five ingredients influence our decisions. AI adds a response we can use to reconsider their weights. The unknown is always present.</p>
@@ -800,7 +806,7 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
     <article class="influence-tile"><div class="influence-picture" aria-label="An unknown becomes visible"><span class="signal-token" style="border-style:dashed;color:var(--muted)">?</span><span class="signal-arrow">→</span><span class="signal-token reveal">!</span></div><h3>Illumination</h3><p>Reveals what I had not seen.</p><p class="ask">What do I now know I do not know?</p></article>
   </div>
   <div class="next"><b>THE DECISION REMAINS MINE</b><p>Agreement is not proof. A challenge is not automatically true. An illuminated unknown is still uncertain. The learner decides what to do with the response.</p></div>
-</section></div></details>
+</section></div><div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close this section <span aria-hidden="true">↑</span></button></div></details>
 <details class="resource"><summary>Choosing the right level of AI assistance</summary><div class="resource-body"><section id="capacity">
   <h2>Choose the right weight</h2>
   <p class="sub">AI can reveal what is within, at the edge of, or beyond the learner’s current capacity. The learning design makes those limits visible. The goal is purposeful practice, not blind trust.</p>
@@ -827,7 +833,7 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
     </div>
   </div>
   <div class="next"><b>THE STRETCH SUBMISSION</b><p>Show the work, what the learner can support with evidence, and what they cannot yet explain. The instructor uses this to guide the next practice.</p></div>
-</section></div></details>
+</section></div><div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close this section <span aria-hidden="true">↑</span></button></div></details>
 <details class="resource"><summary>AI agents and other training settings</summary><div class="resource-body"><section id="agents">
   <h2>When the AI acts: two added rules for agents</h2>
   <p class="sub">Same one idea, higher stakes. With generative AI you are answerable for what you share. An agent acts: it takes steps on its own, so now you are answerable for what it does in your name. That is why an agent gets two more rules. An agent may extend a learner’s reach, but the risk depends on its scope, actions and the impact on others. These two rules keep those actions visible and bounded. Don't read about them, try them. Picture your home office. You gave an agent this job: <strong>"Sort this week's receipts and draft a reply to my landlord about the rent."</strong> Now run it, and read what it does.</p>
@@ -934,7 +940,7 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
   <div class="lesson-ex"><b>ONE RETROFITTED LESSON LOOKS LIKE THIS</b><p id="swEx"></p></div>
   <p class="why" id="swNote"></p>
   </div>
-</section></div></details>
+</section></div><div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close this section <span aria-hidden="true">↑</span></button></div></details>
 <details class="resource"><summary>References</summary><div class="resource-body"><section>
   <h2>References</h2>
   <p class="sub">The process and its checks draw on this work.</p>
@@ -951,7 +957,7 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
     <li>From chalkboards to chatbots: the SELAR framework for AI in the curriculum. <a href="https://arxiv.org/pdf/2411.00783">arXiv</a>. A structured way to embed AI in existing lessons.</li>
     <li>Queen Mary Academy. <a href="https://qmul.ac.uk/queenmaryacademy/educators/innovation-and-scholarship/innovative-pedagogies/centre-for-excellence-in-ai-in-education/blog/items/integrating-ai-in-curriculum-simplifying-complexity-for-broader-adoption.html">Integrating AI in Curriculum: Simplifying Complexity for Broader Adoption</a>. Why simple, low-cost integrations get adopted.</li>
   </ul>
-</section></div></details>
+</section></div><div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close this section <span aria-hidden="true">↑</span></button></div></details>
   <details class="resource"><summary>Cheryl's experience and client feedback</summary><div class="resource-body"><ul class="whoproof">
         <li>Chief Learning Officer for Future Kings, a STEM and cybersecurity nonprofit</li>
         <li>CompTIA certification work with Jason Learning through VIRCYB</li>
@@ -961,8 +967,8 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
       </ul><figure class="whoquote">
     <blockquote><p>Cheryl Abram, through her work with Ypifany, has been an exceptional consultant, providing invaluable guidance and support to my cybersecurity firm. Her strategic insights and innovative ideas have significantly strengthened my service offerings and positioned my business more competitively within the cybersecurity field.</p></blockquote>
     <figcaption>Dr. Wesley Phillips, HSOC Cyber</figcaption>
-  </figure></div></details>
-</div></details>
+  </figure></div><div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close this section <span aria-hidden="true">↑</span></button></div></details>
+</div><div class="retrofit-close-row"><button type="button" class="retrofit-collapse">Close playbook <span aria-hidden="true">↑</span></button></div></details>
 </section>
 
 </main>
@@ -1249,5 +1255,17 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
  window.addEventListener('hashchange',revealHash);
  document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)revealHash();});
  revealHash();
+})();
+</script><script>
+(function(){
+ document.querySelectorAll('.retrofit-collapse').forEach(function(button){
+   button.addEventListener('click',function(){
+     var panel=button.closest('details');
+     if(!panel)return;
+     var summary=panel.querySelector(':scope > summary');
+     panel.open=false;
+     if(summary){summary.focus({preventScroll:true});summary.scrollIntoView({block:'nearest',behavior:'instant'});}
+   });
+ });
 })();
 </script>
