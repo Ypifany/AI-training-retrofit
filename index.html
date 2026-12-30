@@ -275,6 +275,70 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 .whoquote figcaption{margin-top:10px;color:var(--muted);font-weight:600}
 .whocta{margin-top:24px}
 @media (max-width:760px){.who{grid-template-columns:1fr}.whophoto{max-width:340px}}
+
+/* Visual reading aids: exact figures and conceptual diagrams, not measured learner data. */
+.retro-visual{margin:16px 0;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;overflow:hidden}
+.retro-visual figcaption{font-size:13px;color:var(--muted);margin-top:10px}
+.retro-visual h3{font-size:15px;margin:0 0 9px}
+.decision-viz{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:center;background:radial-gradient(circle at 12% 18%,color-mix(in srgb,var(--gold) 12%,var(--surface)),var(--surface) 65%)}
+.uncertainty-label{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.09em;text-transform:uppercase;margin-bottom:12px}
+.weight-list{display:grid;gap:11px}
+.weight-line{display:grid;grid-template-columns:88px 1fr;gap:12px;align-items:center;font-size:14px;font-weight:600}
+.weight-track{height:8px;background:var(--line);border-radius:20px;position:relative}
+.weight-track:before{content:"";display:block;height:100%;width:var(--w);background:var(--gold-deep);border-radius:20px}
+.weight-track:after{content:"";position:absolute;left:var(--w);top:50%;transform:translate(-50%,-50%);width:17px;height:17px;border:3px solid var(--surface);border-radius:50%;background:var(--gold-deep);box-shadow:0 0 0 1px var(--gold-deep)}
+.ai-source{border:1px dashed var(--gold-deep);background:var(--new-bg);border-radius:12px;padding:18px;text-align:center}
+.ai-source strong{display:block;font-size:17px;font-family:Archivo,sans-serif}
+.ai-source p{font-size:13px;margin:8px 0}
+.ai-source .arrow{font-size:29px;line-height:1;color:var(--gold-deep)}
+.influence-viz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.influence-tile{background:var(--surface);border:1px solid var(--line);padding:16px;border-radius:12px;min-width:0}
+.influence-tile h3{margin:10px 0 4px;font-size:17px}
+.influence-tile p{font-size:14px;line-height:1.45;margin:4px 0}
+.influence-tile .ask{font-weight:600;color:var(--muted);font-size:13px}
+.influence-picture{height:112px;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--new-bg);border-radius:10px}
+.signal-token{display:grid;place-items:center;border-radius:50%;width:54px;height:54px;font:bold 25px Archivo,sans-serif;border:2px solid var(--ink);color:var(--ink);background:var(--surface)}
+.signal-token.confirm{border-color:var(--ok);color:var(--ok)}
+.signal-token.challenge{border-color:var(--bad);color:var(--bad)}
+.signal-token.reveal{border-color:var(--gold-deep);color:var(--gold-deep);box-shadow:0 0 0 10px color-mix(in srgb,var(--gold) 19%,transparent)}
+.signal-arrow{font-size:24px;color:var(--muted);font-weight:bold}
+.capacity-viz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center}
+.capacity-field{position:relative;min-height:260px;border-radius:12px;background:radial-gradient(ellipse at center,color-mix(in srgb,var(--gold) 7%,var(--new-bg)),var(--new-bg));display:grid;place-items:center;overflow:hidden}
+.capacity-field .uncertainty-label{position:absolute;top:11px;left:12px;right:12px;text-align:center}
+.capacity-rings{width:236px;height:236px;border:2px dashed var(--gold-deep);border-radius:50%;display:grid;place-items:center;position:relative;margin-top:22px;background:color-mix(in srgb,var(--gold) 10%,transparent)}
+.capacity-middle{width:172px;height:172px;border:2px solid var(--gold-deep);border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--gold) 25%,var(--surface))}
+.capacity-core{width:108px;height:108px;border-radius:50%;display:grid;place-items:center;text-align:center;color:white;background:#2E6B53;font-family:Archivo,sans-serif;font-size:13px;font-weight:700;line-height:1.3;padding:6px;box-sizing:border-box}
+.capacity-legend{display:grid;gap:13px}
+.capacity-key{display:grid;grid-template-columns:16px 1fr;gap:10px;align-items:start}
+.capacity-key>i{width:12px;height:12px;margin-top:4px;border-radius:50%;background:#2E6B53}
+.capacity-key:nth-child(2)>i{background:var(--gold);border:1px solid var(--gold-deep)}
+.capacity-key:nth-child(3)>i{background:transparent;border:2px dashed var(--gold-deep)}
+.capacity-key strong{display:block;font-family:Archivo,sans-serif;font-size:15px}
+.capacity-key p{margin:4px 0 0;font-size:14px;line-height:1.4}
+.finance-visual{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr);gap:18px;align-items:center}
+.finance-visual .finance-photo{width:100%;height:100%;min-height:190px;max-height:250px;object-fit:cover;border-radius:10px;display:block}
+.finance-visual .budget-viz{min-width:0}
+.budget-income{font:800 clamp(26px,4vw,39px) Archivo,sans-serif;margin:4px 0 3px;line-height:1.15}
+.budget-label{color:var(--muted);font-size:13px}
+.budget-bar{display:flex;height:32px;border-radius:6px;overflow:hidden;margin:15px 0 12px;outline:1px solid var(--line)}
+.budget-bar i:nth-child(1){width:58.333333%;background:#233B59}
+.budget-bar i:nth-child(2){width:20.833333%;background:#C9A227}
+.budget-bar i:nth-child(3){width:20.833333%;background:#3A8A66}
+.budget-key{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.budget-key>div{display:grid;grid-template-columns:12px 1fr auto;align-items:center;gap:8px}
+.budget-key i{display:inline-block;width:10px;height:10px;border-radius:2px}
+.budget-key strong{font-variant-numeric:tabular-nums}
+.flow-viz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.flow-card{padding:16px;border-radius:12px;border:1px solid var(--line);background:var(--surface)}
+.flow-card .step-index{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;font:700 16px Archivo,sans-serif;color:var(--navy-ink);background:var(--navy);margin-bottom:8px}
+.flow-card h3{font-size:16px;margin:0 0 8px}
+.flow-card ul{font-size:14px;line-height:1.4;padding-left:18px;margin:0;display:grid;gap:5px}
+.finance-effects{display:grid;gap:7px;margin:10px 0 0}
+.finance-effects>div{display:grid;grid-template-columns:110px 1fr;gap:10px;border-top:1px solid var(--line);padding:10px 0;font-size:14px}
+.finance-effects b{color:var(--gold-deep)}
+.finance-safety{font-size:13px;color:var(--muted);margin:10px 0 0}
+@media(max-width:650px){.decision-viz,.capacity-viz,.finance-visual{grid-template-columns:1fr}.influence-viz,.flow-viz{grid-template-columns:1fr}.influence-picture{height:90px}.finance-visual .finance-photo{max-height:220px}.retro-visual{padding:14px}.finance-effects>div{grid-template-columns:95px 1fr}.ai-source .arrow{transform:rotate(90deg)}.capacity-field{min-height:280px}}
+
 </style>
 
 <div class="wrap">
@@ -293,7 +357,7 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 <div class="spine">
   <div class="k">THE ONE IDEA</div>
   <p class="big">Own what you put your name on.</p>
-  <p>Every rule here comes from one place: the decision remains with the learner. AI produces a response; it can influence a decision, but it does not transfer responsibility for that decision. Approving a response makes the student accountable for choosing to use it. Approval alone does not establish authorship or competence. The student evaluates the response for its intended use, makes their contribution visible and decides what they can stand behind. Permission before action, privacy by default and a human accountable for decisions apply throughout.</p>
+  <p>AI can influence a decision. The learner remains accountable for choosing to use its response. Approval alone does not establish authorship or competence. Evaluate the response, make the contribution visible, and decide what to stand behind. Permission and privacy always apply.</p>
 </div>
 
 <section>
@@ -315,46 +379,75 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
 
 <section id="ai-influence">
   <h2>What AI can influence</h2>
-  <p class="sub">A decision calls on facts, opinions, assumptions, beliefs and feelings, each weighted differently. Uncertainty is always present. AI is another source of information that may influence those weights, not a sixth ingredient or a substitute for the decision.</p>
-  <div class="swaps">
-    <div class="swap"><span class="slot">VALIDATION</span><p class="val">AI supports something the learner already considered.</p><p>What am I now giving more weight to, and why?</p></div>
-    <div class="swap"><span class="slot">INVALIDATION</span><p class="val">AI challenges something the learner considered or assumed.</p><p>What will I reconsider, and what evidence would change my mind?</p></div>
-    <div class="swap"><span class="slot">ILLUMINATION</span><p class="val">AI brings something the learner had not seen into awareness.</p><p>What do I now know I do not know?</p></div>
+  <p class="sub">Five ingredients influence our decisions. AI adds a response we can use to reconsider their weights. The unknown is always present.</p>
+  <figure class="retro-visual decision-viz" aria-label="Illustrative decision weights, with uncertainty in the background. AI is a source of information which may influence any weight.">
+    <div>
+      <div class="uncertainty-label">Uncertainty is always present</div>
+      <div class="weight-list">
+        <div class="weight-line"><span>Facts</span><div class="weight-track" style="--w:76%" aria-hidden="true"></div></div>
+        <div class="weight-line"><span>Opinions</span><div class="weight-track" style="--w:38%" aria-hidden="true"></div></div>
+        <div class="weight-line"><span>Assumptions</span><div class="weight-track" style="--w:55%" aria-hidden="true"></div></div>
+        <div class="weight-line"><span>Beliefs</span><div class="weight-track" style="--w:63%" aria-hidden="true"></div></div>
+        <div class="weight-line"><span>Feelings</span><div class="weight-track" style="--w:43%" aria-hidden="true"></div></div>
+      </div>
+    </div>
+    <div class="ai-source"><strong>AI response</strong><p>Another source of information</p><div class="arrow" aria-hidden="true">←</div><p>I decide whether to adjust the weights.</p></div>
+    <figcaption style="grid-column:1/-1">Illustrative weights, not a score or a recommended balance.</figcaption>
+  </figure>
+  <div class="influence-viz">
+    <article class="influence-tile"><div class="influence-picture" aria-label="Existing idea reinforced"><span class="signal-token">✓</span><span class="signal-arrow">→</span><span class="signal-token confirm">✓</span></div><h3>Validation</h3><p>Supports what I considered.</p><p class="ask">What am I accepting, and why?</p></article>
+    <article class="influence-tile"><div class="influence-picture" aria-label="Existing idea challenged"><span class="signal-token">✓</span><span class="signal-arrow">→</span><span class="signal-token challenge">?</span></div><h3>Invalidation</h3><p>Challenges what I considered.</p><p class="ask">What will I reconsider?</p></article>
+    <article class="influence-tile"><div class="influence-picture" aria-label="An unknown becomes visible"><span class="signal-token" style="border-style:dashed;color:var(--muted)">?</span><span class="signal-arrow">→</span><span class="signal-token reveal">!</span></div><h3>Illumination</h3><p>Reveals what I had not seen.</p><p class="ask">What do I now know I do not know?</p></article>
   </div>
-  <div class="next"><b>THE DECISION REMAINS MINE</b><p>AI agreement is not automatically evidence. A challenge is not automatically true. An illuminated unknown does not become certainty. Let students experience these effects with an approved AI tool and decide what to do with the response.</p></div>
+  <div class="next"><b>THE DECISION REMAINS MINE</b><p>Agreement is not proof. A challenge is not automatically true. An illuminated unknown is still uncertain. The learner decides what to do with the response.</p></div>
 </section>
 
-<section>
+<section id="capacity">
   <h2>The edge: how far the AI reaches</h2>
-  <p class="sub">This is the second part of rule 2. Picture a tether between the student and the work. At the edge the learner can pull the work back, investigate and evaluate it. Beyond the edge, the learner cannot yet evaluate the work independently. In a safe learning experience, becoming aware of that limit can open new possibilities. Uncertainty remains at every level.</p>
-  <div class="steps">
-    <div class="step"><div class="n">&middot;</div><div><b>Inside the student's reach.</b><p>The AI works on ground the student already knows. They can independently check the information against relevant evidence, explain their decisions and notice limitations.</p></div></div>
-    <div class="step"><div class="n">&middot;</div><div><b>At the edge, a stretch.</b><p>The response may help the student attempt something they could not yet do alone. With practice, evidence and feedback, they can investigate and extend their capacity. Do not assume that successful AI-assisted work means the learner can now do it alone.</p></div></div>
-    <div class="step"><div class="n">&middot;</div><div><b>Beyond the edge, awareness or blind trust.</b><p>The AI may produce work the student cannot explain or check. In a sandbox or fictional case, let them experience this gap and decide what to learn, investigate or ask an experienced person to review. Do not approve consequential work on the strength of a polished response. The problem is not being beyond the edge; it is being unaware of it.</p></div></div>
-  </div>
-  <div class="next" style="border-left-color:var(--navy)">
-    <b>THE STRETCH SUBMISSION</b>
-    <p>When a step reaches the edge, the student turns in the work, what they can support with evidence, and what they still cannot explain or verify. The instructor uses those observations to decide what support or practice is needed next.</p>
-  </div>
+  <p class="sub">Think of a tether between the learner and the work. AI can reveal what is within, at the edge of, or beyond the learner’s current capacity.</p>
+  <figure class="retro-visual capacity-viz" aria-label="Three concentric levels of capacity, surrounded by uncertainty">
+    <div class="capacity-field"><div class="uncertainty-label">Uncertainty is always present</div><div class="capacity-rings" aria-hidden="true"><div class="capacity-middle"><div class="capacity-core">Current<br>capacity</div></div></div></div>
+    <div class="capacity-legend">
+      <div class="capacity-key"><i aria-hidden="true"></i><div><strong>Within my reach</strong><p>I can independently evaluate and explain the work.</p></div></div>
+      <div class="capacity-key"><i aria-hidden="true"></i><div><strong>At the edge</strong><p>I can investigate, practice and extend my capacity.</p></div></div>
+      <div class="capacity-key"><i aria-hidden="true"></i><div><strong>Beyond my reach</strong><p>I can recognize what I cannot yet evaluate. Seek evidence, practice or qualified help before consequential use.</p></div></div>
+    </div>
+    <figcaption style="grid-column:1/-1">AI-assisted success does not establish unaided competence.</figcaption>
+  </figure>
+  <div class="next"><b>THE STRETCH SUBMISSION</b><p>Show the work, what the learner can support with evidence, and what they cannot yet explain. The instructor uses this to guide the next practice.</p></div>
 </section>
 
 <section id="financial-management">
   <h2>Worked example: financial management</h2>
-  <p class="sub">Illustrative retrofit for an existing student budgeting activity. The budget is fictional. No new AI course, paid tool or real financial information is needed.</p>
-  <div class="swaps">
-    <div class="swap"><span class="slot">EXISTING ACTIVITY</span><p class="val">Build a monthly budget.</p><p>Students use fictional income and expenses, calculate the balance using a spreadsheet or calculator, and explain their priorities.</p></div>
-    <div class="swap"><span class="slot">ADDED AI STEP</span><p class="val">Ask an approved AI tool to review the same budget.</p><p>Check its calculations independently. Identify assumptions about income, expenses or priorities. Ask what might be missing.</p></div>
-    <div class="swap"><span class="slot">STUDENT SUBMISSION</span><p class="val">Submit a budget and explain the decision.</p><p>What did AI contribute? What did the student accept, reject or investigate? What remains unknown? What could the student do without AI?</p></div>
+  <p class="sub">Keep the budgeting activity. Add one AI review. Use fictional data.</p>
+  <figure class="retro-visual finance-visual">
+    <img class="finance-photo" src="img/finance-budget.webp" width="1000" height="667" loading="lazy" alt="A simple budget worksheet, calculator, pencil, and laptop on a desk">
+    <div class="budget-viz">
+      <div class="budget-label">Illustrative monthly income</div>
+      <div class="budget-income">$1,200</div>
+      <div class="budget-bar" role="img" aria-label="Of 1200 dollars, 700 fixed costs, 250 planned expenses, and 250 remaining"><i></i><i></i><i></i></div>
+      <div class="budget-key">
+        <div><i style="background:#233B59"></i><span>Fixed costs</span><strong>$700</strong></div>
+        <div><i style="background:#C9A227"></i><span>Planned expenses</span><strong>$250</strong></div>
+        <div><i style="background:#3A8A66"></i><span>Remaining</span><strong>$250</strong></div>
+      </div>
+    </div>
+  </figure>
+  <div class="flow-viz">
+    <article class="flow-card"><span class="step-index">1</span><h3>Student builds a budget</h3><ul><li>Calculate income and expenses independently.</li><li>Explain priorities.</li></ul></article>
+    <article class="flow-card"><span class="step-index">2</span><h3>AI reviews the same budget</h3><ul><li>Check calculations.</li><li>Identify assumptions and missing costs.</li></ul></article>
+    <article class="flow-card"><span class="step-index">3</span><h3>Student makes the decision</h3><ul><li>Accept, reject or investigate.</li><li>Submit the budget with reasons and unresolved gaps.</li></ul></article>
   </div>
-  <div class="lesson-ex">
-    <b>TRY THE THREE INFLUENCES</b>
-    <p>Imagine $1,200 in fictional income, $700 in fixed costs and $250 in planned expenses, leaving $250. An AI response might confirm the arithmetic (validation), question whether the listed expenses are complete (invalidation), or point out a cost that was never considered (illumination). All three are useful possibilities, not guaranteed responses. Even if the arithmetic is correct, the proposed priorities may not fit the student’s scenario. The student decides what to use and shows why.</p>
+  <div class="retro-visual">
+    <h3>What might AI bring to the decision?</h3>
+    <div class="finance-effects"><div><b>Validation</b><span>“Your numbers leave $250.”</span></div><div><b>Invalidation</b><span>“Are the listed expenses complete?”</span></div><div><b>Illumination</b><span>“What about an irregular expense not yet listed?”</span></div></div>
+    <figcaption class="finance-safety">Illustrative responses, not guaranteed AI output. The learner independently evaluates each response, including whether it fits the scenario.</figcaption>
   </div>
   <div class="next">
     <b>ADDED LEARNING OBJECTIVE</b>
-    <p>Students will evaluate an AI-assisted budget against independently calculated totals, relevant criteria and the fictional scenario, then explain their own decisions and any unresolved gaps.</p>
-    <p>Use an institution-approved, age-appropriate AI tool. Never enter student names, real account numbers, family income, financial records or other sensitive information. If individual access is unavailable, the instructor can operate the live tool with fictional inputs while students evaluate and direct the activity.</p>
+    <p>Evaluate an AI-assisted budget against independent calculations, relevant criteria and the fictional scenario. Explain decisions and remaining gaps.</p>
   </div>
+  <p class="finance-safety"><strong>Student privacy:</strong> Use institution-approved, age-appropriate AI and fictional inputs only. No real student or family financial information. If individual access is unavailable, the instructor can operate the live tool while students direct and evaluate it.</p>
 </section>
 
 <section>
@@ -837,8 +930,8 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-si
   var pills = Array.prototype.slice.call(document.querySelectorAll('#ctxPills .pill'));
   var sw1 = document.getElementById('sw1'), sw2 = document.getElementById('sw2'),
       sw3 = document.getElementById('sw3'), note = document.getElementById('swNote'),
-      ex = document.getElementById('swEx'), exBox = document.querySelector('.lesson-ex');
-  var cards = Array.prototype.slice.call(document.querySelectorAll('.swap'));
+      ex = document.getElementById('swEx'), exBox = document.querySelector('#swapLive .lesson-ex');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#swapLive .swap'));
   function apply(key, animate){
     var c = CTX[key];
     sw1.textContent = c.s1; sw2.textContent = c.s2; sw3.textContent = c.s3;
