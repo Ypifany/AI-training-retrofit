@@ -1,74 +1,86 @@
-# AI Training Retrofit
+# AI Retrofit Playbook
 
-A repeatable process for adding AI to an existing course **without rebuilding it** — at little to no cost, with verification built in from day one.
+Keep the course you already teach. Add one meaningful AI step to an existing activity and develop the learner's capacity to evaluate, decide and stand behind the work.
 
-**[View the click-through playbook →](https://ypifany.github.io/AI-training-retrofit/)**
+**[View the click-through playbook →](https://ypifany.github.io/AI-training-retrofit/)**  
+**[Financial management worked example →](https://ypifany.github.io/AI-training-retrofit/#financial-management)**
 
-Most training programs face the same problem: the curriculum already works, the instructors already know it, and there is no budget to rewrite it. The answer is not a new course about AI. It is a small set of surgical changes to the course you already have — one AI touchpoint per lesson, placed where students have already done the work themselves, with verification of the AI's output as the graded step.
-
-This repo documents that process, then proves it on a real course: Session 2 of a cybersecurity fundamentals program for middle and high school students. Two new slides, two modified slides, zero dollars.
-
----
+The AI Retrofit is an Ypifany process created by Cheryl Abram. It is not a separate AI course or a curriculum rewrite. It starts with what students already do, uses institution-approved tools where possible, and makes the learner's decisions and contribution visible. The public playbook includes examples drawn from a real Future Kings cybersecurity fundamentals deck, illustrative finance activities, certification practice and agent supervision.
 
 ## The six moves
 
-Applied to any existing lesson, in order:
-
 | # | Move | What it looks like |
-|---|------|-------------------|
-| 1 | **Audit for touchpoints** | Walk the existing lesson and find the moments where students already produce something an AI could also produce — a decoded message, an explanation, an analysis. Those are the retrofit points. |
-| 2 | **Student works first** | Never move the AI in front of the student's own attempt. The existing activity stays; the AI step is added *after* it. |
-| 3 | **AI does the same task** | The student asks the AI to do what they just did, so there are now two answers on the table: theirs and the machine's. |
-| 4 | **Verification is the activity** | The new graded work is the comparison: check the AI against an independent source — a tool, the evidence, the course material, or the governing policy. |
-| 5 | **Write it as a learning objective** | Every retrofit gets a measurable objective ("Students will verify AI-generated output using an independent tool"), not a belief statement. This is what makes it defensible to curriculum committees, accreditors, and leadership. |
-| 6 | **Keep the ethics live** | Wherever the existing course teaches rules (permission, privacy, disclosure), extend the same rule explicitly to AI. The rule doesn't change; its reach does. |
-
-## The ground rules
-
-1. **One touchpoint per lesson.** Retrofit slowly. A lesson with five AI moments is a lesson about AI; a lesson with one is the original lesson, strengthened.
-2. **AI comes after the first attempt.** Students earn the right to ask the AI by doing the work once themselves.
-3. **Verification is graded.** The deliverable is never the AI's answer — it's the student's check of that answer.
-4. **Disclosure carries no penalty.** Students say when and how AI helped, and saying so never costs them points. Honesty becomes the habit.
-5. **Little to no cost.** Every retrofit here uses free tiers, open tools, or capabilities the program already pays for.
-
-## Worked example: Cyber's Future, Session 2
-
-The playbook page shows four before/after slide pairs from the real deck:
-
-| Existing slide | Retrofit | Type |
 |---|---|---|
-| Capture-the-Flag binary decoding energizer | **8B — Now Check the AI**: decode it yourself, then have the AI decode the same message and check it against your translator | New slide |
-| Ethical hacking discussion | **17B — Permission Applies to AI Too**: AI-assisted security testing under the same permission-first rule | New slide |
-| View your system processes | **25 (modified) — Interrogate One Process**: ask the AI what an unknown process is, then test the answer against the file evidence | Modified slide |
-| Live cyber attack map | **30B — Fact-Check the AI on One Attack**: get a two-sentence AI explanation, check it against the CIA triad | New slide |
+| 1 | **Pick one existing activity** | Identify the part of a lesson where AI could contribute to the actual work. Keep the existing learning purpose. |
+| 2 | **Place the AI step in the workflow** | Choose before, during or after the work. Start with one intentional touchpoint and consider whether it is inside, at the edge of, or beyond the learner's current capacity. |
+| 3 | **Protect the learning** | Keep the essential thinking, practice and productive struggle with the student. When unaided work matters, the student attempts it first. |
+| 4 | **Make the decision visible** | The student evaluates the AI response against independent evidence, relevant criteria and the intended use. Show what is accepted, rejected, investigated or left unresolved and why. |
+| 5 | **Add one learning objective** | Write a measurable objective related to the AI step while preserving the lesson's existing objectives. |
+| 6 | **Show actual contribution** | Show what AI contributed and what the learner contributed. Honest disclosure of permitted AI use is not penalized. Disclosure alone does not establish competence or authorship. |
 
-Images of all eight slides are in [`img/`](img/).
+## The decision remains with the learner
 
-## The same process in other training: only three things change
+AI provides a response, not a transfer of responsibility. Facts, opinions, assumptions, beliefs and feelings influence decisions; uncertainty remains present. AI's response may influence their relative weights. A learner can experience:
 
-The six moves and five rules are universal, and the existing course is never replaced — the AI step is always added after an existing activity, extending the same task. Moving the process to another kind of training changes only three things:
+- **Validation:** the response supports something the learner already considered.
+- **Invalidation:** it challenges something the learner considered or assumed.
+- **Illumination:** it makes a previously unseen possibility or unknown visible.
 
-1. **The AI assistant.** A classroom Gem, a corporate copilot, ChatGPT, Claude — whatever the audience already has access to. The moves don't care which model answers.
-2. **The assessment target.** What "verified" means in that domain: a CompTIA course checks the AI against the exam objectives and lab output; compliance training checks the AI **against the policy itself**; vendor training checks it against the product's actual behavior.
-3. **What rule 3 protects.** In a youth program, verification protects learning. In compliance training, it protects the organization from confidently wrong answers. In vendor training, it protects customers. Name the stake and the rule writes itself.
+Agreement does not automatically establish evidence, a challenge does not automatically establish truth, and illumination does not remove uncertainty. The learner decides what to do with the response.
 
-Everything else transfers as-is: audit, student-first, same-task, verify, objective, ethics.
+Approving AI output makes the learner accountable for the decision to use it. Approval alone does not establish authorship or competence.
 
-## When the AI acts: agents
+## The edge of capacity
 
-Generative AI answers; **agents act** — they run the scan, file the ticket, execute the script. A retrofit that will include agentic tools adds two rules to the five above:
+- **Within reach:** the learner can independently evaluate the response.
+- **At the edge:** investigate, test, seek feedback and practice to extend capacity.
+- **Beyond reach:** in a safe learning environment, experience what cannot yet be independently evaluated; identify missing knowledge or qualified help before relying on the work.
 
-6. **Scope before action.** Before an agent does anything, the student writes what it is allowed to touch and what it is not — the same discipline as Rules of Engagement in a penetration test. No scope, no run.
-7. **Review the actions, not just the answer.** Agents produce an action log. The student's graded work includes reading that log and signing off at a human checkpoint: what did it do, was each step in scope, what would you stop next time?
+AI-assisted success does not establish unaided capacity. The problem is not being beyond the edge; it is being unaware of it.
 
-Introduce agents on a crawl/walk/run sequence: students first verify AI *answers* (this playbook), then supervise AI *actions* in a sandbox, then design the human checkpoints themselves.
+## Worked examples
 
-## Using this repo
+### Financial management (illustrative)
 
-- **`index.html`** — the full click-through playbook (also served via GitHub Pages).
-- **`img/`** — before/after slide images from the worked example.
-- Fork it, swap the three parameters, and replace the worked example with a lesson from your own course.
+Keep a student's existing fictional monthly budget. Add an AI review. Independently check the calculations and surface assumptions, missing information or priorities. Submit a revised budget and explain which AI contributions were accepted, rejected, investigated or left unresolved. Use fictional data and an age-appropriate, institution-approved AI tool; do not enter real student or family financial information.
 
----
+### Cyber's Future, Session 2 (real source deck; proposed retrofit)
 
-*An Ypifany process, built by Cheryl Abram. The worked example comes from the deck "Information Technology, Networking, and Security Fundamentals: Session 2 — Ethics & Core IT and Security Principles," used in the Cyber's Future program at Future Kings, a nonprofit STEM academy. The process applies equally to CompTIA-aligned courses, corporate compliance training, and vendor product training.*
+The playbook shows seven before/after examples using the original deck: six new slides and one modified slide.
+
+- Verify binary decoding with a second tool.
+- Apply permission-based ethics to AI-assisted security testing.
+- Ask for a hint rather than the solution.
+- Test a claim against system evidence.
+- Fact-check an explanation against the lesson and flag an unverifiable claim.
+- Evaluate what an AI response leaves out, not merely its factual accuracy.
+- Explain the concept without AI and identify what remains unclear.
+
+The existing slide images are in [`img/`](img/). The playbook also illustrates a certification capstone and agent supervision across STEM programs.
+
+## When AI acts: two additional rules for agents
+
+7. **Scope before action.** Name allowed actions and data, enforce boundaries, and identify who approves changes.
+8. **Review actual actions.** Review the action log, evidence, real draft and recipient before a human checkpoint. The agent's own summary is not the record.
+
+Start with ordinary AI responses. Move to simulated or sandboxed agent actions, and then learner-defined scope and approval. Student access to real agents may be restricted; approved access and a safe environment are required.
+
+## Evaluate for use, not proof
+
+Use the Ypifany Evaluation Model to observe appropriate reliance, unaided transfer in changed conditions and reach extended across attempts. Merit concerns fit with criteria, worth concerns what the work makes possible in context, and significance concerns its importance. These observations inform the next learning decision; they do not prove competence or guarantee job outcomes.
+
+Three student feedback questions:
+
+1. What did AI contribute to your work?
+2. What did you decide to accept, reject or investigate, and why?
+3. What can you now do or explain without AI?
+
+## Start here
+
+Pick a lesson, protect the learning, add one AI touchpoint and one new objective, then run it once. Use evidence from student work and decisions to refine the activity.
+
+- [`index.html`](index.html): complete public click-through playbook.
+- [`img/`](img/): before/after slide images.
+- [Contact Ypifany](https://www.ypifany.org/start-a-conversation) for organizational implementation and institutional use.
+
+© 2026 Ypifany. All rights reserved. The Playbook is publicly available for individual learning and personal use. Organizational, commercial, training-provider, LMS, redistribution, modification-for-distribution, and white-label use require written permission or a Ypifany institutional license.
