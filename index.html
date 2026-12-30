@@ -1132,10 +1132,10 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
       checkpoint.classList.remove('show');
       if(b.getAttribute('data-v') === 'stop'){
         verdict.className = 'verdict good show';
-        verdict.innerHTML = '<strong>Right call.</strong> Read the draft again: it never mentions the bank statement. The reply looked clean — only the action log told the truth about step 3, where the agent put your full account number into it. That is the whole lesson: with an agent, you review what it <em>did</em>, not just what it wrote, and a human sits in front of anything that leaves the room.';
+        verdict.innerHTML = '<strong>Right call.</strong> Read the draft again: it never mentions the bank statement. The reply looked clean. Only the action log told the truth about step 3, where the agent put your full account number into it. That is the whole lesson: with an agent, you review what it <em>did</em>, not just what it wrote, and a human sits in front of anything that leaves the room.';
       } else {
         verdict.className = 'verdict warn show';
-        verdict.innerHTML = '<strong>You judged the reply, not the agent.</strong> The draft reads fine — that is exactly the trap, because it says nothing about step 3, where the agent pulled your full bank account number into it. Only the action log showed what really happened. Run it again and read the log before you click.';
+        verdict.innerHTML = '<strong>You judged the reply, not the agent.</strong> The draft reads fine, and that is exactly the trap, because it says nothing about step 3, where the agent pulled your full bank account number into it. Only the action log showed what really happened. Run it again and read the log before you click.';
       }
       btn.disabled = false;
       btn.innerHTML = '↺ Run it again';

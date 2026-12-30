@@ -5,7 +5,7 @@ Keep the course you already teach. Add one meaningful AI step to an existing act
 **[View the click-through playbook →](https://ypifany.github.io/AI-training-retrofit/)**  
 **[Financial management worked example →](https://ypifany.github.io/AI-training-retrofit/#financial-management)**
 
-The AI Retrofit is an Ypifany process created by Cheryl Abram. It is not a separate AI course or a curriculum rewrite. It starts with what students already do, uses institution-approved tools where possible, and makes the learner's decisions and contribution visible. The public playbook includes examples drawn from a real Future Kings cybersecurity fundamentals deck, illustrative finance activities, certification practice and agent supervision.
+The AI Retrofit is an Ypifany process created by Cheryl Abram. It is not a separate AI course or a curriculum rewrite. It starts with what students already do, uses institution-approved tools where possible, and makes the learner's decisions and contribution visible. The public playbook includes examples drawn from a real cybersecurity fundamentals deck from a nonprofit STEM program, illustrative finance activities, certification practice and agent supervision.
 
 ## The six moves
 
